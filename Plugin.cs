@@ -13,7 +13,7 @@ public class Plugin : BaseUnityPlugin {
     
     public const string Name = "CameraMotionIntensity";
     public const string GUID = "party.goatpup.cameramotionintensity";
-    public const string Version = "1.0.0";
+    public const string Version = "1.0.1";
 
     private void Awake() {
         Logger = base.Logger;
@@ -101,8 +101,8 @@ public static class Patches {
 
         if (Config.chromaticAbberationIntensity.Value != 100) {
             chromaticAbberationAmount = 
-                chromaticAbberationAmount * (1 - (Config.chromaticAbberationIntensity.Value / 100f)) 
-                + 0.15f * (Config.chromaticAbberationIntensity.Value / 100f);
+                0.015f * (1 - (Config.chromaticAbberationIntensity.Value / 100f)) 
+                + chromaticAbberationAmount * (Config.chromaticAbberationIntensity.Value / 100f);
         }
     }
 
