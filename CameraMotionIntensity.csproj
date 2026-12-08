@@ -5,7 +5,7 @@
     <AssemblyName>CameraMotionIntensity</AssemblyName>
     <Product>Adjust camera motion intensity in UNBEATABLE</Product>
     <Description>https://github.com/goatgirlclover/UNBEATABLE-CameraMotionIntensity</Description>
-    <Version>1.0.1</Version>
+    <Version>1.1.0</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
     <RestoreAdditionalProjectSources>
@@ -20,7 +20,7 @@
     <PackageReference Include="BepInEx.Analyzers" Version="1.*" PrivateAssets="all" />
     <PackageReference Include="BepInEx.Core" Version="5.*" />
     <PackageReference Include="BepInEx.PluginInfoProps" Version="2.*" />
-	<PackageReference Include="UnityEngine.Modules" Version="6000.3.6" IncludeAssets="compile" />
+	  <PackageReference Include="UnityEngine.Modules" Version="6000.3.6" IncludeAssets="compile" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))' == 'net'">
