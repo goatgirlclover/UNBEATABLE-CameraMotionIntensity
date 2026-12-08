@@ -5,7 +5,7 @@
     <AssemblyName>CameraMotionIntensity</AssemblyName>
     <Product>Adjust camera motion intensity in UNBEATABLE</Product>
     <Description>https://github.com/goatgirlclover/UNBEATABLE-CameraMotionIntensity</Description>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
     <RestoreAdditionalProjectSources>

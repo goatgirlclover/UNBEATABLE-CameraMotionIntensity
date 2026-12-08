@@ -276,13 +276,16 @@ public static class Patches {
     [HarmonyPatch(typeof(Utilities.TweenableFloatContainer), "SetValue")]
     static void VHSPrefix(ref float value) {
         value *= Config.vhsIntensity.Value / 100f;
+        if (value == 0f) { value = 0.001f; }
     }
 
     [HarmonyPrefix]
     [HarmonyPatch(typeof(Utilities.TweenableFloatContainer), "TweenValue")]
     static void VHSPrefixTween(ref float start, ref float result) {
         start *= Config.vhsIntensity.Value / 100f;
+        if (start == 0f) { start = 0.001f; }
         result *= Config.vhsIntensity.Value / 100f;
+        if (result == 0f) { result = 0.001f; }
     }
 
     [HarmonyPatch]
