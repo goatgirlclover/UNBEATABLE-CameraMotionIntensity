@@ -19,7 +19,7 @@ public class Plugin : BaseUnityPlugin {
     
     public const string Name = "CameraMotionIntensity";
     public const string GUID = "party.goatpup.cameramotionintensity";
-    public const string Version = "1.1.0";
+    public const string Version = "1.1.1";
 
     private void Awake() {
         Logger = base.Logger;
