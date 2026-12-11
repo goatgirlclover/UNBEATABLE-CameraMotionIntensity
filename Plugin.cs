@@ -19,13 +19,14 @@ public class Plugin : BaseUnityPlugin {
     
     public const string Name = "CameraMotionIntensity";
     public const string GUID = "party.goatpup.cameramotionintensity";
-    public const string Version = "1.1.1";
+    public const string Version = "1.1.2";
 
     private void Awake() {
         Logger = base.Logger;
         Logger.LogInfo($"Plugin {GUID} is loaded!");
         CameraMotionIntensity.Config.BindSettings(Config);
         Harmony.PatchAll();
+        CameraMotionIntensity.Config.CheckHitRotationPatch();
     }
 
     private void OnDestroy() { 
@@ -150,7 +151,7 @@ public static class Config {
             "Disable automatic camera rotation whenever inputting either lane. Enable to more closely mimic vanilla Reduced Camera Motion behavior."
         );
         disableHitRotation.SettingChanged += UpdateSettingsEvent;
-        CheckHitRotationPatch();
+        //CheckHitRotationPatch();
 
         camFramerateIndependence = Config.Bind(
             "Camera Speed",
